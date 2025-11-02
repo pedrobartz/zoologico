@@ -1,0 +1,27 @@
+package br.edu.atitus.pedro.bartz.zoo_digital.animais;
+
+import br.edu.atitus.pedro.bartz.zoo_digital.comportamentos.Corredor; 
+import br.edu.atitus.pedro.bartz.zoo_digital.comportamentos.Nadador;
+import br.edu.atitus.pedro.bartz.zoo_digital.comportamentos.Voador;
+
+public abstract class Mamifero extends Animal {
+    private boolean temPelo;
+
+    public Mamifero(String nome, int idade, boolean temPelo) {
+        super(nome, "Mamífero", idade);
+        this.temPelo = temPelo;
+    }
+
+    public boolean isTemPelo() {
+        return temPelo;
+    }
+
+    public void setTemPelo(boolean temPelo) {
+        this.temPelo = temPelo;
+    }
+
+    public void amamentar(){
+        System.out.println(this.getNome() + " está amamentando seu filhotinho.");
+    }
+    
+}
